@@ -1,77 +1,60 @@
----------------------------------------------------
-Hemophilia Care Connect
----------------------------------------------------
-Connecting Patients, NGOs & Hospitals — Faster. Smarter. Together.
+# Hemophilia Care Connect
 
----------------------------------------------------
+A platform that connects hemophilia patients, NGOs and hospitals, so patients can quickly find where clotting factor is available and who can help.
 
-What Is This?
+## The Problem
 
-Hemophilia Care Connect is India's first all-in-one digital platform designed to bridge the critical gap between Patients, NGOs, and Hospitals on a single connected network.
+Clotting factor (Factor VIII and IX) is available only in a limited number of cities and hospitals. During a bleed, patients often lose critical time because information is scattered:
 
-Timely access to Factor therapy can save lives — but patients often face critical delays due to fragmented information. This platform exists to eliminate that delay.
+- Patients do not know which hospital currently has Factor VIII or IX.
+- There is no easy way to find active NGOs in a city.
+- Patients cannot check whether the vials they need are in stock.
+- There is no simple tool to estimate the dose for a bleed.
+- In an emergency, there is no single place to reach hospitals and NGOs together.
 
----------------------------------------------------
+## Features
 
-Problem Statements
+| Feature | What it does |
+| --- | --- |
+| **Hospital factor availability** | Search hospitals by city or region and see the stock of Factor VIII, Factor IX, DDAVP and more, as updated by the hospital. |
+| **NGO directory** | Browse NGOs by city and send them a direct message for support. |
+| **Dose calculator** | Enter weight, hemophilia type (A or B), factor type (VIII or IX) and bleed severity (minor, moderate, major). Returns the estimated IU, the number of vials, and a suggested mix of 250, 500 or 1000 IU vials. |
+| **Patient requests** | Share your situation with hospitals and NGOs in one request. |
+| **NGO registration and dashboard** | Register an NGO, manage city-wise coverage, and respond to patient requests. |
 
-Patients don't know which hospital has Factor VIII or IX — we solve this with real-time hospital inventory and city-level search.
+> **Medical disclaimer:** The dose calculator gives an estimate only. Always confirm the dose with your treating doctor or hemophilia treatment centre.
 
-There's no way to find active NGOs by city — we provide a verified NGO directory with direct messaging.
-
-Patients cannot check if required vials are available — we show live stock status updated directly by hospitals.
-
-There's no tool to calculate the correct dosage — we built a smart dose calculator for any bleed severity.
-
-Patients feel alone during emergencies — our unified request system connects all stakeholders instantly.
-
----------------------------------------------------
-
-Key Features
-
-Hospital Factor Availability
-Real-time stock of Factor VIII, Factor IX, DDAVP, and more. Search hospitals by city or region and see instant availability status.
-
-Connect with NGOs
-Browse verified NGOs near your city, send direct messages for support, and receive quick guidance from NGO volunteers.
-
-Smart Factor Dose Calculator
-Enter your weight in kg, hemophilia type (A or B), factor type (VIII or IX), and bleeding situation (minor, moderate, or major). The calculator returns the required IU dosage, number of vials needed, and recommended vial sizes of 250, 500, or 1000 IU.
-
-Patient Assistance and Emergency Support
-Share your situation directly with hospitals and NGOs. Get guidance, availability info, and support in minutes.
-
-NGO Registration and Dashboard
-One-click NGO registration. Manage city-wise coverage and receive and respond to patient requests instantly.
-
----------------------------------------------------
-
-How It Works
+## How It Works
 
 ```mermaid
 graph LR
-    P[Patient] -->|Submits Request| PL[Platform]
-    PL -->|Matches by City| NGO[NGO]
-    PL -->|Checks Stock| H[Hospital]
-    NGO -->|Support & Guidance| P
-    H -->|Factor Availability| P
-    PL -->|Dose Calculation| P
+    P[Patient] -->|Submits request| PL[Platform]
+    PL -->|Matches by city| NGO[NGO]
+    PL -->|Checks stock| H[Hospital]
+    NGO -->|Support and guidance| P
+    H -->|Factor availability| P
+    PL -->|Dose estimate| P
 ```
 
----
+## User Roles
 
-Tech Stack
+| Role | Can do |
+| --- | --- |
+| Patient | Search hospitals, contact NGOs, use the dose calculator |
+| NGO | Register, manage coverage, respond to patient requests |
+| Hospital | Update factor stock, respond to queries |
+| Admin | Manage the whole platform |
 
-Backend: Java 17, Spring Boot
-Database: MongoDB
-Authentication: JWT, OAuth2
-DevOps: Docker
+## Tech Stack
 
----------------
+- **Backend:** Java 17, Spring Boot
+- **Database:** MongoDB
+- **Authentication:** JWT, OAuth2
+- **DevOps:** Docker, GitHub Actions CI/CD
 
-Getting Started
+## Getting Started
 
-Prerequisites: Java 17, Spring Boot, MongoDB, Docker and Docker Compose.
+**Prerequisites:** Docker and Docker Compose.
 
 ```bash
 git clone https://github.com/Manas-Rastogi/hemophilia-care-connect.git
@@ -79,49 +62,25 @@ cd hemophilia-care-connect
 docker-compose up --build
 ```
 
-----------
-
-User Roles
-
-Patient — Search hospitals, contact NGOs, use dose calculator.
-NGO — Register, manage coverage, respond to patient requests.
-Hospital — Update factor stock, respond to queries.
-Admin — Full platform management.
-
----
-
-Our Vision
-
-Every Hemophilia patient receives factor therapy on time. No child or patient waits for treatment. Hospitals and NGOs work together through a connected digital ecosystem.
-
-This platform is more than a tool — it is a lifeline, a community, a support system.
-
----
-
-Contributing
+## Contributing
 
 Contributions are welcome.
 
 ```bash
 git checkout -b feature/YourFeature
-git commit -m 'Add YourFeature'
+git commit -m "Add YourFeature"
 git push origin feature/YourFeature
 ```
 
 Then open a Pull Request.
 
----------------------------------------------------
+## Vision
 
-Author
+Every hemophilia patient gets factor therapy on time, and hospitals and NGOs work together through one connected system.
 
-Developed by Manas
-Role: Java Developer
-Tech Focus: Spring Boot Docker, MongoDB, GitHub Actions CI/CD
+## Author
 
----------------------------------------------------
+Built by [Manas Rastogi](https://github.com/Manas-Rastogi) (Java, Spring Boot, Docker, MongoDB).
 
-Support
----------------------------------------------------
-If this project matters to you, give it a star and share it.
+If this project is useful to you, please give it a star.
 
-Together, we can use technology to make healthcare more accessible — one patient at a time.
