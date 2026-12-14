@@ -1,1 +1,18 @@
-
+date,hospital_name,city,factor_type,vial_size_iu,received,spent,balance,demand_sent,pharmacy_quantity,source_type,data_status
+2026-10-16,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor VIII,250,3060,2820,240,1000,,Hospital letter,Historical reported balance
+2026-10-16,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor VIII,500,500,500,0,500,,Hospital letter,Historical reported balance
+2026-10-16,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor IX,600,336,336,0,200,,Hospital letter,Historical reported balance
+2026-11-02,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor VIII,250,3300,3300,0,1000,,Hospital letter,Historical reported balance
+2026-11-02,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor VIII,500,800,600,200,500,,Hospital letter,Historical reported balance
+2026-11-02,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor IX,600,336,336,0,200,,Hospital letter,Historical reported balance
+2026-11-14,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor VIII,250,3300,3300,0,1000,,Hospital letter,Historical reported balance
+2026-11-14,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor VIII,500,800,800,0,500,,Hospital letter,Historical reported balance
+2026-11-14,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor IX,600,336,336,0,200,,Hospital letter,Historical reported balance
+2026-12-07,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor VIII,250,3540,3503,37,1000,,Hospital letter,Historical reported balance
+2026-12-07,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor VIII,500,1000,916,84,500,,Hospital letter,Historical reported balance
+2026-12-07,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor IX,600,446,446,0,200,,Hospital letter,Historical reported balance
+2026-11-16,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor IX,,,,,,54,Pharmacy message,Reported quantity
+2026-11-18,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor VIII,250,,,,,240,Pharmacy message,Reported quantity
+2026-11-28,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor VIII,500,,,,,200,Pharmacy message,Reported quantity
+2026-12-03,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor IX,,,,,,Available (quantity not stated),Pharmacy message,Quantity unknown
+2026-12-11,Maharana Pratap Jila Sanyukt Chikitsalaya,Bareilly,Factor IX,,,,,,40,Pharmacy message,Reported quantity
